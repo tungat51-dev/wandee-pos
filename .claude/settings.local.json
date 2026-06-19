@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000/api/menu)",
+      "Bash(curl -s -c /tmp/cookies.txt -X POST http://localhost:3000/api/auth/login -H \"Content-Type: application/json\" -d '{\"username\":\"wandee\",\"password\":\"9999\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/auth/login -H \"Content-Type: application/json\" -d '{\"username\":\"wandee\",\"password\":\"wrong\"}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/sales -H \"Content-Type: application/json\" -d '{\"items\":[{\"menuId\":\"m01\",\"name\":\"วานิลลา\",\"price\":45,\"qty\":2},{\"menuId\":\"m07\",\"name\":\"ชาเขียวมัทฉะ\",\"price\":55,\"qty\":1}],\"received\":200}')",
+      "Bash(curl -s http://localhost:3000/api/sales/summary)",
+      "Bash(powershell.exe -Command \"Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force\")"
+    ]
+  }
+}

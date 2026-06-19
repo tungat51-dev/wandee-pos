@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+dist/
+.env*
+!.env.example
+data/db.json
+*.log
+.DS_Store
